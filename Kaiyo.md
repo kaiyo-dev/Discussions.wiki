@@ -1,5 +1,19 @@
 # Introduction
 
+Kaiyo is a tool which makes your day-to-day CD practices easier and hassle-free. It sits on top of the cloud providers and controls the deployment lifecycle of your application, resource management, access control and more.
+
+Modern systems running at a high scale require a lot of effort in setting up and maintaining an infrastructure which sustains all the containers running under the hood. With that, there are a lot of things that need to be taken care of like deployments, rollbacks, recurring optimisation, monitoring, access control, secrets management, etc. This is where Kaiyo steps in by providing an additional layer of control where each of these factors are simplified to a great extent by avoiding the need for a user to understand multiple concepts and the separate integration of different technologies. But it does so in a way that the user isn’t devoided of fine grained control over the components.
+
+The need to finely tune your resources on a cloud to save on your cloud bills is taken care of by Kaiyo by leveraging server less deployments and dynamic upscaling/downscaling with bare minimum metrics input from the user. To be summarise, it’s an all-in-one tool to manage your application on cloud.
+
+Some key features of Kaiyo:
+* Easy deployments.
+* Hassle-free rollbacks.
+* Enterprise grade logging and monitoring.
+* Resource access control.
+* Secrets management.
+* Dynamic upscaling/downscaling with bare minimum user inputs.
+
 # Kaiyo.dev Serverless CD
 
 
