@@ -7,12 +7,14 @@ Modern systems running at a high scale require a lot of effort in setting up and
 The need to finely tune your resources on a cloud to save on your cloud bills is taken care of by Kaiyo by leveraging server less deployments and dynamic upscaling/downscaling with bare minimum metrics input from the user. To be summarise, it’s an all-in-one tool to manage your application on cloud.
 
 Some key features of Kaiyo:
-* Easy deployments.
-* Hassle-free rollbacks.
-* Enterprise grade logging and monitoring.
-* Resource access control.
-* Secrets management.
-* Dynamic upscaling/downscaling with bare minimum user inputs.
+* Easy deployments. 🚀
+* Hassle-free rollbacks. ◀️
+* Enterprise grade logging and monitoring.📈
+* Resource access control. 🔐
+* Secrets management. 🔑
+* Dynamic upscaling/downscaling with bare minimum user inputs. 😎
+
+....and more.
 
 # Kaiyo.dev Serverless CD
 
