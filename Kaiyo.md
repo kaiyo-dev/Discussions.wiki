@@ -71,5 +71,5 @@ computeResources:
 
 This video shows cluster creation and how to do a deployment using Kaiyo.dev console
 
-[![IMAGE ALT TEXT HERE](http://img.youtube.com/vi/hofnqppuVsUn/0.jpg)](https://www.youtube.com/watch?v=hofnqppuVsUn)
+[![DEMO](http://img.youtube.com/vi/hofnqppuVsUn/0.jpg)](https://www.youtube.com/watch?v=hofnqppuVsUn)
 
