@@ -67,8 +67,16 @@ computeResources:
     utilization: {{scaling_percentage}}% # percentage of resource utilisation before scales 
 ```
 
-# Demonstration of creating a cluster and doing a deployment
+### Demo
 
-https://user-images.githubusercontent.com/26045331/208689937-2ce046e6-595a-41b4-a706-b05cf2df9c6c.mp4
+This video shows cluster creation and how to do a deployment using Kaiyo.dev console
+
+ <iframe width="560" height="315"
+src="https://user-images.githubusercontent.com/26045331/208689937-2ce046e6-595a-41b4-a706-b05cf2df9c6c.mp4" 
+frameborder="0" 
+allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" 
+allowfullscreen></iframe>
+
+
 
 
