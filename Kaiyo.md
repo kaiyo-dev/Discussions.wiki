@@ -73,3 +73,7 @@ This video shows cluster creation and how to do a deployment using Kaiyo.dev con
 
 [![IMAGE_ALT](https://img.youtube.com/vi/hofnqppuVsU/0.jpg)](https://www.youtube.com/watch?v=hofnqppuVsU)
 
+{{< rawhtml >}}
+ <iframe width="560" height="315" src="https://www.youtube.com/embed/hofnqppuVsU" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+{{< /rawhtml >}}
+
