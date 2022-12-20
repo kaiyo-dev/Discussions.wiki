@@ -67,4 +67,8 @@ computeResources:
     utilization: {{scaling_percentage}}% # percentage of resource utilisation before scales 
 ```
 
-# Pricing 
+# Demonstration of creating a cluster and doing a deployment
+
+https://user-images.githubusercontent.com/26045331/208689937-2ce046e6-595a-41b4-a706-b05cf2df9c6c.mp4
+
+
