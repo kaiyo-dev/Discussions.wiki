@@ -75,21 +75,20 @@ This video shows cluster creation and how to do a deployment using Kaiyo.dev con
 
 # FAQ(s)
 
-* How much cost saving to expect?
-<br /> According to our benchmarking, kaiyo.dev can provide around 50% cost savings on cloud infrastructure. Although this can vary in accordance with the low level implementation of the application.
+### How much cost saving to expect ?
+According to our benchmarking, Kaiyo can provide around 50% cost savings on cloud infrastructure. Although, this can vary in accordance with the low-level implementation of the application.
 
-* How do you guarantee SLA?
-Availability : 99.999%
-IST time deployment support
-Consultation for migration of new applications to Kaiyo
+### How do you guarantee SLA ?
+* Availability : 99.999%.
+* IST time deployment support.
+* Consultation for migration of new applications to Kaiyo.
 
-* What value does it add to day to day engineering?
-Almost Zero Devops [No code for pipelines]
-Does all the heavy-lifting for CD with minimal engineering effort
-Management and Monitoring is largely simplified
-Easily pluggable with existing cloud resources. One can use the same cloud provider accounts to deploy applications. No need of any migrations.
+### What value does it add to day-to-day engineering ?
+* Almost Zero Devops with no-code approach. 
+* Does all the heavy-lifting for CD with very minimal engineering effort.
+* Management and Monitoring is highly simplified.
+* Easily pluggable with existing cloud resources. One can use the same cloud provider accounts to deploy applications. No need for any extra efforts for migrations.
 
-
-* Is it compatible with existing CI tools?
-Yes , it is compatible. One can easily integrate it with all  well known CI frameworks/tools existing in the market.
+### Is it compatible with existing CI tools ?
+Yes, it is compatible. One can easily integrate it with all  well known CI frameworks/tools existing in the market.
 
