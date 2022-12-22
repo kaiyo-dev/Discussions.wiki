@@ -87,7 +87,7 @@ According to our benchmarking, Kaiyo can provide around 50% cost savings on clou
 * Almost Zero Devops with no-code approach. 
 * Does all the heavy-lifting for CD with very minimal engineering effort.
 * Management and Monitoring is highly simplified.
-* Easily pluggable with existing cloud resources. One can use the same cloud provider accounts to deploy applications. No need for any extra efforts for migrations.
+* Easily pluggable with existing cloud resources. One can use the same cloud provider accounts to deploy applications, no need for any extra efforts for migrations.
 
 ### Is it compatible with existing CI tools ?
 Yes, it is compatible. One can easily integrate it with all  well known CI frameworks/tools existing in the market.
