@@ -76,7 +76,7 @@ This video shows cluster creation and how to do a deployment using Kaiyo.dev con
 # FAQ(s)
 
 * How much cost saving to expect?
-According to our benchmarking , kaiyo.dev can provide around 50% cost savings on cloud infrastructure. Although this can vary in accordance with the low level implementation of the application.
+<br /> According to our benchmarking, kaiyo.dev can provide around 50% cost savings on cloud infrastructure. Although this can vary in accordance with the low level implementation of the application.
 
 * How do you guarantee SLA?
 Availability : 99.999%
